@@ -1,0 +1,144 @@
+.job-bg {
+  background-color: black;
+  min-height: 100vh;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  padding: 40px;
+  gap: 50px;
+}
+.container-1 {
+  top: 130px;
+  height: 150vh;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 1;
+  width: 15vw;
+  border: 1px solid green;
+}
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  color: #6366f1;
+  padding: 10px;
+  border-radius: 15px;
+  height: 180px;
+}
+.profile-img {
+  height: 60px;
+  width: 60px;
+}
+.bio {
+  color: black;
+  font-size: 16px;
+}
+.check-box {
+  height: 18px;
+  width: 18px;
+  align-self: center;
+}
+.each-input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+hr {
+  width: 100%;
+}
+label {
+  align-self: center;
+  margin-top: 3px;
+}
+.container-2 {
+  top: 100px;
+  flex-grow: 1;
+  width: 80vw;
+}
+.radio {
+  height: 18px;
+  width: 18px;
+  align-self: center;
+}
+Header {
+  position: fixed;
+}
+.profile-name {
+  font-size: 18px;
+}
+.salary-text {
+  font-size: 18px;
+}
+.search-input {
+  width: 100%;
+  padding-left: 20px;
+  padding-bottom: 10px;
+  border-width: 0px;
+  height: 30px;
+}
+.search-button {
+  border: 1px solid #475569;
+  background-color: #202020;
+  cursor: pointer;
+  height: 30px;
+  width: 60px;
+}
+.search-icon {
+  color: white;
+  align-self: center;
+}
+.search-container {
+  height: 30px;
+  border: 1px solid #475569;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 27%;
+  border-radius: 5px;
+}
+.job-card {
+  background-color: #202020;
+  padding: 20px;
+  margin: 20px;
+  width: 90%;
+  border-radius: 20px;
+}
+.company-role {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+.company-logo {
+  height: 80px;
+  width: 80px;
+  margin-right: 10px;
+}
+.align-job-salary {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-right: 20px;
+  padding-left: 10px;
+}
+h1 {
+  font-size: 26px;
+}
+.star-logo {
+  color: yellow;
+  margin-bottom: 20px;
+}
+.location-logo {
+  align-self: center;
+  margin-top: 5px;
+}
+p {
+  font-size: 16px;
+}
+.item-link {
+  text-decoration: none;
+  color: white;
+}
+.rating {
+  margin-bottom: 40px;
+}

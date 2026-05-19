@@ -1,0 +1,73 @@
+.login-bg {
+  background-color: black;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #f8fafc;
+}
+.login-image-container {
+  align-self: center;
+}
+.login-details-container {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input {
+  width: 98%;
+  background-color: transparent;
+  border: 1px solid #7e858e;
+  height: 35px;
+  margin-top: 8px;
+  border-radius: 5px;
+  outline: none;
+  color: #f8fafc;
+  padding-left: 15px;
+}
+/* For Chrome, Edge, Safari */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #202020 inset !important;
+  -webkit-text-fill-color: white !important;
+  caret-color: white; /* cursor color */
+}
+
+/* Prevent background flashing on focus */
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #202020 inset !important;
+  -webkit-text-fill-color: white !important;
+  color: white;
+}
+.login-btn {
+  width: 98%;
+  height: 35px;
+  margin-top: 10px;
+  background-color: #4f46e5;
+  color: white;
+  outline: none;
+  border-radius: 5px;
+  border-width: 0px;
+  cursor: pointer;
+}
+@media screen and (min-width: 768px) {
+  .login-card {
+    background-color: #202020;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    border-radius: 10px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .login-card {
+    background-color: #202020;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    border-radius: 10px;
+  }
+}
